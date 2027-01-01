@@ -77,3 +77,7 @@ Platform terms: follow the marketplace's own rules for automation and messaging;
   package works on your machine, then follow the workflow top to bottom.
   Scripts print plain-language results and use exit codes (0 = ok) so
   agents can branch on them.
+
+## Best practices
+
+Answer within the hour when you can; keep drafts short and friendly; log agreed prices in the thread before meetup; never share home address early.
